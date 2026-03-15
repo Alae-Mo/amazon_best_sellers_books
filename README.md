@@ -6,7 +6,7 @@ So, I like making little fun projects, but one problem I always face as a reader
 
 I don’t want to waste my time or money on a book I might not enjoy. Sure, learning new things is never a waste, but I’d rather invest in books that give me more value. Usually, I try to find books **people loved**, books that got famous, or books recommended by readers with similar interests. But even then, it’s often **too slow to find what I really want**.
 
-Then I stumbled upon a tutorial on [@Codedex.io](https://github.com/Dusch4593) called *"Analyze Best Selling Amazon Books with Pandas"* by Grace Peters ([@Dusch4593](https://github.com/Dusch4593)). And I thought, “Hey, I’ve learned some Python for data science at school… why not put it to the test and actually **benefit from it** ¯\\_(ツ)_/¯”
+Then I stumbled upon a tutorial on [@Codedex.io](http://github.com/codedex-io) called *"Analyze Best Selling Amazon Books with Pandas"* by Grace Peters ([@Dusch4593](https://github.com/Dusch4593)). And I thought, “Hey, I’ve learned some Python for data science at school… why not put it to the test and actually **benefit from it** ¯\\_(ツ)_/¯”
 
 > PS: I thought about using Google Colab because we used it at school, but I ended up doing this in VS Code instead.
 
